@@ -13,7 +13,7 @@ Hostinger serve file statici da `public_html`: carica **il contenuto** di questa
 **Con Git (consigliato: si aggiorna con un clic)**
 1. hPanel → *Siti web* → *Gestisci* → *Avanzate* → *Git*.
 2. Repository: l'URL di questo repository GitHub; branch: `main`; cartella: lasciala vuota (= `public_html`). `public_html` deve essere vuota la prima volta.
-3. Il repository è privato: copia la *chiave SSH* che Hostinger mostra nella stessa pagina e aggiungila su GitHub → repository → *Settings* → *Deploy keys*.
+3. Se il repository è privato, copia la *chiave SSH* che Hostinger mostra nella stessa pagina e aggiungila su GitHub → repository → *Settings* → *Deploy keys* (per un repository pubblico non serve).
 4. Premi *Deploy*. Per gli aggiornamenti futuri basta ripremere *Deploy* (o attivare l'*Auto deployment* con il webhook indicato da Hostinger).
 
 **Con il File Manager (hPanel)**
