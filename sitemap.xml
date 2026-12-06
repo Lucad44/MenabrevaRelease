@@ -1,83 +1,83 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://www.menabreva.example/</loc>
+    <loc>https://menabreva.com/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.menabreva.example/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.menabreva.example/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://menabreva.com/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://menabreva.com/"/>
   </url>
   <url>
-    <loc>https://www.menabreva.example/corsi-kitesurf/</loc>
+    <loc>https://menabreva.com/corsi-kitesurf/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.menabreva.example/corsi-kitesurf/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.menabreva.example/corsi-kitesurf/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://menabreva.com/corsi-kitesurf/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://menabreva.com/corsi-kitesurf/"/>
   </url>
   <url>
-    <loc>https://www.menabreva.example/kite-house/</loc>
+    <loc>https://menabreva.com/kite-house/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.menabreva.example/kite-house/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.menabreva.example/kite-house/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://menabreva.com/kite-house/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://menabreva.com/kite-house/"/>
   </url>
   <url>
-    <loc>https://www.menabreva.example/spot-lago-di-como/</loc>
+    <loc>https://menabreva.com/spot-lago-di-como/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.menabreva.example/spot-lago-di-como/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.menabreva.example/spot-lago-di-como/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://menabreva.com/spot-lago-di-como/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://menabreva.com/spot-lago-di-como/"/>
   </url>
   <url>
-    <loc>https://www.menabreva.example/contatti/</loc>
+    <loc>https://menabreva.com/contatti/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.menabreva.example/contatti/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.menabreva.example/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://menabreva.com/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://menabreva.com/contatti/"/>
   </url>
   <url>
-    <loc>https://www.menabreva.example/cucina/</loc>
+    <loc>https://menabreva.com/cucina/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.menabreva.example/cucina/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.menabreva.example/cucina/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://menabreva.com/cucina/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://menabreva.com/cucina/"/>
   </url>
   <url>
-    <loc>https://www.menabreva.example/faq/</loc>
+    <loc>https://menabreva.com/faq/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.menabreva.example/faq/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.menabreva.example/faq/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://menabreva.com/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://menabreva.com/faq/"/>
   </url>
   <url>
-    <loc>https://www.menabreva.example/chi-siamo/</loc>
+    <loc>https://menabreva.com/chi-siamo/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.menabreva.example/chi-siamo/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.menabreva.example/chi-siamo/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://menabreva.com/chi-siamo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://menabreva.com/chi-siamo/"/>
   </url>
   <url>
-    <loc>https://www.menabreva.example/diventa-istruttore/</loc>
+    <loc>https://menabreva.com/diventa-istruttore/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.menabreva.example/diventa-istruttore/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.menabreva.example/diventa-istruttore/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://menabreva.com/diventa-istruttore/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://menabreva.com/diventa-istruttore/"/>
   </url>
   <url>
-    <loc>https://www.menabreva.example/kite-camp/</loc>
+    <loc>https://menabreva.com/kite-camp/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.menabreva.example/kite-camp/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.menabreva.example/kite-camp/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://menabreva.com/kite-camp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://menabreva.com/kite-camp/"/>
   </url>
 </urlset>
